@@ -1,0 +1,10 @@
+[package]
+name = "compliance-vault"
+version = "0.1.0"
+description = "Canister Motoko nativo per la compliance GDPR e NIS2 su Caffeine"
+repository = "https://github.com"
+license = "AGPL-3.0-only"
+keywords = ["gdpr", "compliance", "dpo", "icp", "caffeine"]
+
+[dependencies]
+base = "https://github.com"
